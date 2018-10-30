@@ -1,13 +1,11 @@
-4  Blue LED
+[7 LEDS :4 Blue 1 Red 1 Yellow and 1 Green](https://en.wikipedia.org/wiki/Light-emitting_diode)
 
-1 green 1 blue 1 yellow LED
+[4 push Buttons](https://en.wikipedia.org/wiki/Push-button)
 
-4 push Buttons
+[1 Arduino](https://en.wikipedia.org/wiki/Arduino)
 
-1 Arduino
+[24 Jumper wires](https://en.wikipedia.org/wiki/Jump_wire)
 
-24 Jumper wires
+[Protoboards](https://en.wikipedia.org/wiki/Breadboard)
 
-Protoboards
-
-11 1K Resisitors 
+[11 1K Resisitors](https://en.wikipedia.org/wiki/Resistor) 
