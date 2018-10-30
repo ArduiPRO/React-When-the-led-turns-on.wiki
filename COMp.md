@@ -1,1 +1,0 @@
-[LEDS](https://en.wikipedia.org/wiki/Light-emitting_diode)
